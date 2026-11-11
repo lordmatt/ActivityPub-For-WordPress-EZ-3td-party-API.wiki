@@ -11,6 +11,11 @@ For as long as this project is live, this can be a repository of recipes for doi
 
 - TBA
 
+## Things you can do near enough natively
+
+- [[Follow]]
+- [[unfollow]]
+
 ## Where to find things
 
 I hope to make a list of places to find the things you might need for doing other things with it.
