@@ -1,0 +1,11 @@
+For as long as this project is live, this can be a repository of recipes for doing things with the [ActivityPub WordPress plugin](https://github.com/automattic/wordpress-activitypub).
+
+## Things included in the library
+
+
+## Things not (yet) included
+
+
+## Where to find things
+
+I hope to make a list of places to find the things you might need for doing other things with it.
