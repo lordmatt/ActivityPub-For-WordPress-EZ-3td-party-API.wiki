@@ -2,6 +2,8 @@ For as long as this project is live, this can be a repository of recipes for doi
 
 ## Things included in the library
 
+- [[How to force a facepile]]
+
 
 ## Things not (yet) included
 
