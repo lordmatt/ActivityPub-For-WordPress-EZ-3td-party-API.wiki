@@ -5,6 +5,7 @@ For as long as this project is live, this can be a repository of recipes for doi
 - [[How to force a facepile]]
 - [[How to correct comment counts]]
 - [[How to repalce comment count with reaction count]]
+- [[Get followers for another blog in the same network]]
 
 
 ## Things not (yet) included
@@ -14,6 +15,6 @@ For as long as this project is live, this can be a repository of recipes for doi
 ## Things you can do near enough natively
 
 - [[Follow]]
-- [[unfollow]]
+- [[Unfollow]]
 
 
