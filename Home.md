@@ -22,4 +22,4 @@ Please link to your code recipes in this section
 
 ## Guides in the main documentation
 
-= [How to run ActivityPub with your blog in a subdirectory](https://github.com/Automattic/wordpress-activitypub/blob/trunk/docs/how-to/wordpress-in-a-subdir.md)
+- [How to run ActivityPub with your blog in a subdirectory](https://github.com/Automattic/wordpress-activitypub/blob/trunk/docs/how-to/wordpress-in-a-subdir.md)
