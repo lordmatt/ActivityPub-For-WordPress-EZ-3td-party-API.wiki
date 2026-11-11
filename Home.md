@@ -20,4 +20,6 @@ Please link to your code recipes in this section
 - [[Unfollow]]
 - [[Count Followers]]
 
+## Guides in the main documentation
 
+= [How to run ActivityPub with your blog in a subdirectory](https://github.com/Automattic/wordpress-activitypub/blob/trunk/docs/how-to/wordpress-in-a-subdir.md)
