@@ -1,1 +1,1 @@
-**Please note:** The library is _not_ production-ready yet. It has _not_ been rigorously tested at this stage.
+**Please note:** The library is _not_ production-ready yet. It has _not_ been rigorously tested at this stage. However, the code snippets used mostly come from production servers. Please remember to test your code befor use.
