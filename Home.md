@@ -7,6 +7,13 @@ For as long as this project is live, this can be a repository of recipes for doi
 - [[How to replace comment count with reaction count]]
 - [[Get followers for another blog in the same network]]
 
+## Method signatures in the library without PoC code
+
+- [[get_extra_fields()]]
+- [[purge_reader_unused_tags()]]
+- [[purge_reader($userid)]]
+- [[get_biography($userid)]]
+- [[set_biography($userid)]]
 
 ## Things not (yet) included
 
